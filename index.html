@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krótki poradnik i przykłady prac do konkursu Inkscape Low Poly Geometric.">
+  <title>Inkscape Low Poly - Poradnik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#start" class="brand">Inkscape <span>Low Poly</span></a>
+      <nav class="nav" aria-label="Nawigacja">
+        <a href="#przyklady">Przykłady</a>
+        <a href="#jak-zrobic">Jak zrobić</a>
+        <a href="#wysylka">Eksport i wysyłka</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="start">
+    <!-- Krótkie wprowadzenie -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Low Poly Geometric</h1>
+        <p class="lead">
+          Rysujesz siatkę z trójkątów na wybranym zdjęciu i wypełniasz je kolorami. Zobacz przykłady i zrób własną pracę w 5 prostych krokach.
+        </p>
+        <div class="hero-actions">
+          <a href="#jak-zrobic" class="btn btn-primary">Jak to zrobić?</a>
+          <a href="#przyklady" class="btn btn-secondary">Zobacz przykłady</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Przykładowe prace -->
+    <section id="przyklady" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Przykładowe prace</h2>
+          <p>Kliknij dowolną grafikę, żeby ją powiększyć i zobaczyć układ trójkątów.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="art-card" data-caption="Tukan - od siatki trójkątów do gotowego koloru">
+            <div class="art-frame">
+              <img src="img/tukan.jpg" alt="Low Poly Tukan - siatka trójkątów i gotowa praca" loading="lazy">
+            </div>
+            <figcaption>Siatka → gotowy kolor</figcaption>
+          </figure>
+
+          <figure class="art-card" data-caption="Geometryczny Lis - małe trójkąty na pysku i oczach">
+            <div class="art-frame">
+              <img src="img/lis.jpg" alt="Low Poly Lis" loading="lazy">
+            </div>
+            <figcaption>Lis</figcaption>
+          </figure>
+
+          <figure class="art-card" data-caption="Flaming - proste przejścia kolorów i geometryczne tło">
+            <div class="art-frame">
+              <img src="img/flaming.jpg" alt="Low Poly Flaming" loading="lazy">
+            </div>
+            <figcaption>Flaming</figcaption>
+          </figure>
+
+          <figure class="art-card" data-caption="Kolorowy ptak - kontrastowe, nieoczywiste barwy">
+            <div class="art-frame">
+              <img src="img/ptak.jpg" alt="Low Poly Kolorowy ptak" loading="lazy">
+            </div>
+            <figcaption>Kolorowy ptak</figcaption>
+          </figure>
+
+          <figure class="art-card" data-caption="Pikachu - styl Low Poly świetnie działa też na postaciach z gier i bajek">
+            <div class="art-frame">
+              <img src="img/pikachu.jpg" alt="Low Poly Pikachu" loading="lazy">
+            </div>
+            <figcaption>Pikachu</figcaption>
+          </figure>
+
+          <figure class="art-card" data-caption="Squirtle - wyraźna siatka z widocznym konturem">
+            <div class="art-frame">
+              <img src="img/squirtle.jpg" alt="Low Poly Squirtle" loading="lazy">
+            </div>
+            <figcaption>Squirtle</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Krótki tutorial krok po kroku -->
+    <section id="jak-zrobic" class="section section-tinted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Jak to zrobić w Inkscape?</h2>
+          <p>Wystarczą 3 narzędzia i 5 prostych kroków.</p>
+        </div>
+
+        <a class="video-link" href="https://www.youtube.com/watch?v=j6BpB3QeURA" target="_blank" rel="noopener noreferrer">
+          <span class="video-icon" aria-hidden="true">▶</span>
+          <div>
+            <strong>Wolisz obejrzeć? Zobacz poradnik wideo na YouTube</strong>
+            <span>youtube.com/watch?v=j6BpB3QeURA</span>
+          </div>
+          <span class="video-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div>
+              <h3>Wrzucasz zdjęcie</h3>
+              <p>Kliknij <strong>Plik → Importuj</strong> (<kbd>Ctrl</kbd>+<kbd>I</kbd>) i wstaw wybrane zdjęcie. Otwórz warstwy (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>L</kbd>), zablokuj warstwę ze zdjęciem (kłódka) i dodaj nową warstwę powyżej.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <span class="step-num">2</span>
+            <div>
+              <h3>Włączasz magnes (Przyciąganie)</h3>
+              <p>Kliknij ikonę <strong>magnesu</strong> w prawym górnym rogu (<kbd>%</kbd>) i zaznacz <strong>Przyciąganie do węzłów ostrych</strong>. Dzięki temu trójkąty będą stykać się idealnie bez przerw.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <span class="step-num">3</span>
+            <div>
+              <h3>Rysujesz siatkę trójkątów</h3>
+              <p>Wybierz <strong>Pióro Béziera</strong> (<kbd>B</kbd>). Klikaj pojedynczo 3 wierzchołki i zamknij trójkąt (nie przeciągaj myszką). Ustaw cienki kontur bez wypełnienia. Na detalach (oczy, nos) rób mniejsze trójkąty.</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <span class="step-num">4</span>
+            <div>
+              <h3>Pobierasz kolory Pipetą</h3>
+              <p>Zaznacz trójkąt (<kbd>S</kbd>) → przełącz na <strong>Pipetę</strong> (<kbd>D</kbd>) i kliknij w jego środek, żeby pobrać kolor ze zdjęcia. Na koniec zaznacz wszystko (<kbd>Ctrl</kbd>+<kbd>A</kbd>) i usuń kontur (<kbd>Shift</kbd> + klik na <strong>X</strong> na dole po lewej).</p>
+            </div>
+          </li>
+
+          <li class="step">
+            <span class="step-num">5</span>
+            <div>
+              <h3>Ukrywasz zdjęcie</h3>
+              <p>W panelu warstw kliknij ikonę <strong>oka</strong> przy warstwie ze zdjęciem, żeby je schować. Możesz dodać proste tło pod spodem i gotowe!</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="shortcuts-strip" aria-label="Najważniejsze skróty">
+          <span><kbd>B</kbd> Pióro</span>
+          <span><kbd>S</kbd> Zaznacz</span>
+          <span><kbd>D</kbd> Pipeta</span>
+          <span><kbd>N</kbd> Popraw węzły</span>
+          <span><kbd>%</kbd> Magnes</span>
+          <span><kbd>Ctrl</kbd>+<kbd>Z</kbd> Cofnij</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eksport i wysyłka -->
+    <section id="wysylka" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Jak wyeksportować i wysłać pracę?</h2>
+          <p>Przygotuj dwa pliki: projekt <strong>.svg</strong> (do weryfikacji) oraz gotowy obrazek <strong>.png</strong>.</p>
+        </div>
+
+        <div class="export-grid">
+          <div class="export-card">
+            <span class="export-tag">1. Plik projektu (.svg)</span>
+            <h3>Zapisz plik Inkscape</h3>
+            <ol>
+              <li>Kliknij <strong>Plik → Zapisz jako…</strong></li>
+              <li>Wybierz format <strong>Inkscape SVG (*.svg)</strong>.</li>
+              <li>Nazwij plik: <code>Imie_Nazwisko_Klasa.svg</code> i zapisz.</li>
+            </ol>
+          </div>
+
+          <div class="export-card">
+            <span class="export-tag">2. Gotowy obrazek (.png)</span>
+            <h3>Wyeksportuj do PNG</h3>
+            <ol>
+              <li>Kliknij <strong>Plik → Eksportuj</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>E</kbd>).</li>
+              <li>Po prawej wybierz zakładkę <strong>Strona</strong> lub <strong>Rysunek</strong> (sama grafika).</li>
+              <li>Wybierz folder zapisu, wpisz <code>Imie_Nazwisko_Klasa.png</code> i kliknij <strong>Eksportuj</strong>.</li>
+            </ol>
+          </div>
+
+          <div class="export-card export-card-accent">
+            <span class="export-tag">3. Wysłanie pracy</span>
+            <h3>Wyślij na mobiDzienniku</h3>
+            <ol>
+              <li>Otwórz <strong>mobiDziennik</strong> i napisz wiadomość do nauczyciela: <strong>Palonka Paulina</strong>.</li>
+              <li>Załącz <strong>oba pliki</strong>: <code>.png</code> oraz <code>.svg</code>.</li>
+              <li>W tytule wiadomości wpisz: <strong>Konkurs Inkscape - Imię Nazwisko, Klasa</strong>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox do powiększania zdjęć -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Zamknij">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
